@@ -1,0 +1,6 @@
+{
+  "source": "decoded/look-row-10.png",
+  "reference": "decoded/look-row-9.png",
+  "scale": 0.9493201483312732,
+  "purpose": "Equalize original row raster resolution, one transform on complete strip; original native pixels preserved separately."
+}

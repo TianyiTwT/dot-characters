@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "size": [
+    1536,
+    2288
+  ],
+  "frame_size": [
+    192,
+    208
+  ],
+  "animation_frames": 73,
+  "neutral_frames": 1,
+  "sha256": "f6c8011f442a1d1dfb4fc33cb16bbc59265ec81a3b0fe9d49335988633f0115c",
+  "quality_passed": true,
+  "jump": {
+    "idle_baseline": 202,
+    "jump_baselines": [
+      202,
+      193,
+      173,
+      195,
+      202
+    ],
+    "airborne_lift_pixels": 29,
+    "landing_delta_pixels": 0
+  },
+  "warnings": [
+    "look direction 202.5 accepted with a reviewed warning",
+    "look direction 292.5 accepted with a reviewed warning",
+    "look direction 337.5 accepted with a reviewed warning",
+    "157.5->180 diff is a local outlier (2800 pixels vs neighbor average 1854)"
+  ]
+}

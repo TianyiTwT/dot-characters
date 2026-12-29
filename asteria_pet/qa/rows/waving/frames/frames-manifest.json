@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "state": "waving",
+      "frames": [
+        "qa/rows/waving/frames/waving/00.png",
+        "qa/rows/waving/frames/waving/01.png",
+        "qa/rows/waving/frames/waving/02.png",
+        "qa/rows/waving/frames/waving/03.png"
+      ],
+      "method": "components"
+    }
+  ]
+}

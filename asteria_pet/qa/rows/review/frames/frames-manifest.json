@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "state": "review",
+      "frames": [
+        "qa/rows/review/frames/review/00.png",
+        "qa/rows/review/frames/review/01.png",
+        "qa/rows/review/frames/review/02.png",
+        "qa/rows/review/frames/review/03.png",
+        "qa/rows/review/frames/review/04.png",
+        "qa/rows/review/frames/review/05.png"
+      ],
+      "method": "components"
+    }
+  ]
+}

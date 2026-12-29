@@ -1,0 +1,69 @@
+{
+  "ok": true,
+  "atlas": "final/spritesheet-extended.png",
+  "encoded_bytes": 3233511,
+  "sha256": "391e0babe79c80f7119998462dcb82152866283f52fe2d0c268cb6953c7e95f2",
+  "jump": {
+    "idle_baseline": 202,
+    "jump_baselines": [
+      202,
+      188,
+      166,
+      183,
+      202
+    ],
+    "airborne_lift_pixels": 36,
+    "landing_delta_pixels": 0
+  },
+  "look_registration": {
+    "neutral_center_x": 95.5,
+    "look_centers_x": [
+      94.0,
+      94.5,
+      95.5,
+      94.5,
+      93.5,
+      93.5,
+      93.5,
+      93.5,
+      95.0,
+      95.0,
+      96.0,
+      96.0,
+      97.0,
+      96.0,
+      96.5,
+      97.5
+    ],
+    "look_widths": [
+      108,
+      107,
+      107,
+      107,
+      103,
+      105,
+      103,
+      105,
+      108,
+      106,
+      108,
+      108,
+      106,
+      106,
+      107,
+      107
+    ],
+    "maximum_center_drift_pixels": 2.0,
+    "maximum_width_ratio": 1.0485436893203883
+  },
+  "errors": [],
+  "warnings": [
+    "look direction 067.5 accepted with a reviewed warning",
+    "look direction 202.5 accepted with a reviewed warning",
+    "look direction 247.5 accepted with a reviewed warning",
+    "look direction 292.5 accepted with a reviewed warning",
+    "look direction 337.5 accepted with a reviewed warning",
+    "157.5->180 diff is a local outlier (1637 pixels vs neighbor average 996)",
+    "337.5->000 diff is a local outlier (2023 pixels vs neighbor average 1039)"
+  ]
+}

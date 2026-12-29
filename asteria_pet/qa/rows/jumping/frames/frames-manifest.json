@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "state": "jumping",
+      "frames": [
+        "qa/rows/jumping/frames/jumping/00.png",
+        "qa/rows/jumping/frames/jumping/01.png",
+        "qa/rows/jumping/frames/jumping/02.png",
+        "qa/rows/jumping/frames/jumping/03.png",
+        "qa/rows/jumping/frames/jumping/04.png"
+      ],
+      "method": "components"
+    }
+  ]
+}
